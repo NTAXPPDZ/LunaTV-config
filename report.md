@@ -1,6 +1,6 @@
 # 源接口健康检测报告
 
-最近更新时间：2026-12-21 04:21 CST
+最近更新时间：2026-12-22 07:19 CST
 
 **总源数:** 70 | **检测关键词:** 你好
 
@@ -8,12 +8,12 @@
 
 | 状态 | 资源名称 | 地址 | API | 搜索功能 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |
 |------|---------|-----|-----|---------|---------:|--------:|-------:|--------------|
-| 🚨 | 🎬猫眼资源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ❌ | 27 | 3 | 90.0% | ✅✅✅✅❌❌❌ |
-| 🚨 | 🔞souavZY | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 10 | 20 | 33.3% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞-美少女- | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞-黄AVZY | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞白嫖资源 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞色猫资源 | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod/?ac=list) | ❌ | 10 | 20 | 33.3% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🎬猫眼资源 | [Link](https://www.maoyanzy.com) | [Link](https://api.maoyanapi.top/api.php/provide/vod) | ❌ | 26 | 4 | 86.7% | ✅✅✅❌❌❌❌ |
+| 🚨 | 🔞souavZY | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 9 | 21 | 30.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞-美少女- | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ❌ | 16 | 14 | 53.3% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞-黄AVZY | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ❌ | 16 | 14 | 53.3% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞白嫖资源 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ❌ | 16 | 14 | 53.3% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞色猫资源 | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod/?ac=list) | ❌ | 9 | 21 | 30.0% | ❌❌❌❌❌❌❌ |
 | 🛡 | 🎬飘零资源 | [Link](https://p2100.net) | [Link](https://p2100.net/api.php/provide/vod) | 🛡 | 0 | 30 | 0.0% | 🛡🛡🛡🛡🛡🛡🛡 |
 | 🛡 | 🎬百度云zy | [Link](https://bdzy1.com) | [Link](https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod) | 🛡 | 0 | 30 | 0.0% | 🛡🛡🛡🛡🛡🛡🛡 |
 | 🛡 | 🎬艾旦影视 | [Link](https://lovedan.net) | [Link](https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod) | 🛡 | 0 | 30 | 0.0% | 🛡🛡🛡🛡🛡🛡🛡 |
@@ -27,7 +27,7 @@
 | ✅ | 🎬魔都资源 | [Link](https://www.moduzy.net) | [Link](https://www.mdzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬非凡资源 | [Link](https://cj.ffzyapi.com) | [Link](https://api.ffzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬暴风资源 | [Link](https://bfzy.tv) | [Link](https://bfzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🎬最大资源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | 不匹配 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 🎬最大资源 | [Link](https://zuida.xyz) | [Link](https://api.zuidapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬无尽资源 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.me/api.php/provide/vod) | 不匹配 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬新浪资源 | [Link](https://xinlangapi.com) | [Link](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬天涯影视 | [Link](https://tyyszy.com) | [Link](https://tyyszyapi.com/api.php/provide/vod) | ❌ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -40,7 +40,7 @@
 | ✅ | 🎬如意资源 | [Link](https://www.ryzyw.com) | [Link](https://cj.rycjapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬豪华资源 | [Link](https://www.haohuazy.com) | [Link](https://hhzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬量子影视 | [Link](https://lzizy.net) | [Link](https://cj.lziapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🎬最大点播 | [Link](https://zuidazy.co) | [Link](https://zuidazy.me/api.php/provide/vod) | 不匹配 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 🎬最大点播 | [Link](https://zuidazy.co) | [Link](https://zuidazy.me/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬无尽影视 | [Link](https://wujinzy.com) | [Link](https://api.wujinapi.com/api.php/provide/vod) | 不匹配 | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬优质资源 | [Link](https://1080zyk4.com) | [Link](https://api.yzzy-api.com/inc/apijson.php) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬虎牙资源 | [Link](https://www.huyaapi.com) | [Link](https://www.huyaapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -55,7 +55,7 @@
 | ✅ | 🔞番号资源 | [Link](http://fhapi9.com) | [Link](http://fhapi9.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞-老色逼- | [Link](https://apilsbzy1.com) | [Link](https://apilsbzy1.com/api.php/provide/vod) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞小鸡资源 | [Link](https://xiaojizy.live) | [Link](https://api.xiaojizy.live/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞黄色仓库 | [Link](https://hsckzy.xyz) | [Link](https://hsckzy.xyz/api.php/provide/vod) | ✅ | 26 | 4 | 86.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 🔞黄色仓库 | [Link](https://hsckzy.xyz) | [Link](https://hsckzy.xyz/api.php/provide/vod) | ✅ | 27 | 3 | 90.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞-大奶子- | [Link](https://apidanaizi.com) | [Link](https://apidanaizi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞jkun资源 | [Link](https://jkunzyapi.com) | [Link](https://jkunzyapi.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞乐播资源 | [Link](https://lbapi9.com) | [Link](https://lbapi9.com/api.php/provide/vod) | ✅ | 30 | 0 | 100.0% | ✅✅✅✅✅✅✅ |
@@ -84,642 +84,6 @@
 
 ```json
 [
-  {
-    "date": "2026-11-21",
-    "keyword": "你好",
-    "results": [
-      {
-        "name": "🎬-爱奇艺-",
-        "api": "https://iqiyizyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1587
-      },
-      {
-        "name": "🎬茅台资源",
-        "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "无结果",
-        "ms": 1072
-      },
-      {
-        "name": "🎬iKun资源",
-        "api": "https://ikunzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 738
-      },
-      {
-        "name": "🎬电影天堂",
-        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 739
-      },
-      {
-        "name": "🎬猫眼资源",
-        "api": "https://api.maoyanapi.top/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1100
-      },
-      {
-        "name": "🎬量子资源",
-        "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1640
-      },
-      {
-        "name": "🎬360 资源",
-        "api": "https://360zyzz.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 915
-      },
-      {
-        "name": "🎬极速资源",
-        "api": "https://jszyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 827
-      },
-      {
-        "name": "🎬魔都资源",
-        "api": "https://www.mdzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1204
-      },
-      {
-        "name": "🎬非凡资源",
-        "api": "https://api.ffzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 2240
-      },
-      {
-        "name": "🎬暴风资源",
-        "api": "https://bfzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 299
-      },
-      {
-        "name": "🎬最大资源",
-        "api": "https://api.zuidapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "不匹配",
-        "ms": 325
-      },
-      {
-        "name": "🎬无尽资源",
-        "api": "https://api.wujinapi.me/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 329
-      },
-      {
-        "name": "🎬新浪资源",
-        "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 360
-      },
-      {
-        "name": "🎬天涯影视",
-        "api": "https://tyyszyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 347
-      },
-      {
-        "name": "🎬速播资源",
-        "api": "https://subocaiji.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 536
-      },
-      {
-        "name": "🎬金鹰点播",
-        "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 199
-      },
-      {
-        "name": "🎬飘零资源",
-        "api": "https://p2100.net/api.php/provide/vod",
-        "disabled": false,
-        "success": false,
-        "blocked": true,
-        "searchStatus": "🛡",
-        "ms": 132
-      },
-      {
-        "name": "🎬U酷影视",
-        "api": "https://api.ukuapi88.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 130
-      },
-      {
-        "name": "🎬光速资源",
-        "api": "https://api.guangsuapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 113
-      },
-      {
-        "name": "🎬红牛资源",
-        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 229
-      },
-      {
-        "name": "🎬魔都动漫",
-        "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 438
-      },
-      {
-        "name": "🎬如意资源",
-        "api": "https://cj.rycjapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1266
-      },
-      {
-        "name": "🎬豪华资源",
-        "api": "https://hhzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 738
-      },
-      {
-        "name": "🎬百度云zy",
-        "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-        "disabled": false,
-        "success": false,
-        "blocked": true,
-        "searchStatus": "🛡",
-        "ms": 809
-      },
-      {
-        "name": "🎬艾旦影视",
-        "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
-        "disabled": false,
-        "success": false,
-        "blocked": true,
-        "searchStatus": "🛡",
-        "ms": 790
-      },
-      {
-        "name": "🎬量子影视",
-        "api": "https://cj.lziapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1207
-      },
-      {
-        "name": "🎬最大点播",
-        "api": "https://zuidazy.me/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "不匹配",
-        "ms": 573
-      },
-      {
-        "name": "🎬无尽影视",
-        "api": "https://api.wujinapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 324
-      },
-      {
-        "name": "🎬优质资源",
-        "api": "https://api.yzzy-api.com/inc/apijson.php",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 556
-      },
-      {
-        "name": "🎬虎牙资源",
-        "api": "https://www.huyaapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 236
-      },
-      {
-        "name": "🎬鸭鸭资源",
-        "api": "https://cj.yayazy.net/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 536
-      },
-      {
-        "name": "🎬索尼资源",
-        "api": "https://suoniapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 214
-      },
-      {
-        "name": "🎬快车资源",
-        "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 253
-      },
-      {
-        "name": "🎬闪电资源",
-        "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 249
-      },
-      {
-        "name": "🎬樱花资源",
-        "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 525
-      },
-      {
-        "name": "🔞麻豆视频",
-        "api": "https://91md.me/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 239
-      },
-      {
-        "name": "🔞155-资源",
-        "api": "https://155api.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 156
-      },
-      {
-        "name": "🔞玉兔资源",
-        "api": "https://apiyutu.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 227
-      },
-      {
-        "name": "🔞番号资源",
-        "api": "http://fhapi9.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 517
-      },
-      {
-        "name": "🔞-老色逼-",
-        "api": "https://apilsbzy1.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 182
-      },
-      {
-        "name": "🔞小鸡资源",
-        "api": "https://api.xiaojizy.live/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 143
-      },
-      {
-        "name": "🔞黄色仓库",
-        "api": "https://hsckzy.xyz/api.php/provide/vod",
-        "disabled": false,
-        "success": false,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 168
-      },
-      {
-        "name": "🔞-大奶子-",
-        "api": "https://apidanaizi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 438
-      },
-      {
-        "name": "🔞jkun资源",
-        "api": "https://jkunzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 145
-      },
-      {
-        "name": "🔞乐播资源",
-        "api": "https://lbapi9.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 575
-      },
-      {
-        "name": "🔞奶香资源",
-        "api": "https://Naixxzy.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 833
-      },
-      {
-        "name": "🔞森林资源",
-        "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 370
-      },
-      {
-        "name": "🔞辣椒资源",
-        "api": "https://apilj.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 741
-      },
-      {
-        "name": "🔞鲨鱼资源",
-        "api": "https://shayuapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 901
-      },
-      {
-        "name": "🔞豆豆资源",
-        "api": "https://api.douapi.cc/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 304
-      },
-      {
-        "name": "🔞滴滴资源",
-        "api": "https://api.ddapi.cc/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 340
-      },
-      {
-        "name": "🔞黑料资源",
-        "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 639
-      },
-      {
-        "name": "🔞桃花资源",
-        "api": "https://thzy1.me/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1131
-      },
-      {
-        "name": "🔞精品资源",
-        "api": "https://www.jingpinx.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1069
-      },
-      {
-        "name": "🔞 CK-资源",
-        "api": "https://ckzy.me/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 179
-      },
-      {
-        "name": "🔞souavZY",
-        "api": "https://api.souavzyw.net/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 251
-      },
-      {
-        "name": "🔞-美少女-",
-        "api": "https://www.msnii.com/api/json.php",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 340
-      },
-      {
-        "name": "🔞-黄AVZY",
-        "api": "https://www.pgxdy.com/api/json.php",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 336
-      },
-      {
-        "name": "🔞白嫖资源",
-        "api": "https://www.kxgav.com/api/json.php",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 272
-      },
-      {
-        "name": "🔞杏吧资源",
-        "api": "https://xingba222.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 498
-      },
-      {
-        "name": "🔞大地资源",
-        "api": "https://dadiapi.com/api.php/provide/vod/",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 839
-      },
-      {
-        "name": "🔞色猫资源",
-        "api": "https://api.souavzyw.net/api.php/provide/vod/?ac=list",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 163
-      },
-      {
-        "name": "🔞-奥斯卡-",
-        "api": "https://aosikazy.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "❌",
-        "ms": 242
-      },
-      {
-        "name": "🔞精品98",
-        "api": "https://jp98.vip/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 834
-      },
-      {
-        "name": "🔞极品资源",
-        "api": "https://jipinvip1.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 429
-      },
-      {
-        "name": "🔞天美资源",
-        "api": "https://tmzyz.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 866
-      },
-      {
-        "name": "🎬巨量资源",
-        "api": "https://api.juliang.live/api/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 1200
-      },
-      {
-        "name": "🎬芒果资源",
-        "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 331
-      },
-      {
-        "name": "🔞星夜资源",
-        "api": "https://xyezy.com/api.php/provide/vod",
-        "disabled": false,
-        "success": true,
-        "blocked": false,
-        "searchStatus": "✅",
-        "ms": 552
-      }
-    ]
-  },
   {
     "date": "2026-11-22",
     "keyword": "你好",
@@ -19161,6 +18525,642 @@
         "blocked": false,
         "searchStatus": "✅",
         "ms": 722
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "keyword": "你好",
+    "results": [
+      {
+        "name": "🎬-爱奇艺-",
+        "api": "https://iqiyizyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 939
+      },
+      {
+        "name": "🎬茅台资源",
+        "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "无结果",
+        "ms": 1180
+      },
+      {
+        "name": "🎬iKun资源",
+        "api": "https://ikunzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 575
+      },
+      {
+        "name": "🎬电影天堂",
+        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 669
+      },
+      {
+        "name": "🎬猫眼资源",
+        "api": "https://api.maoyanapi.top/api.php/provide/vod",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 1199
+      },
+      {
+        "name": "🎬量子资源",
+        "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1497
+      },
+      {
+        "name": "🎬360 资源",
+        "api": "https://360zyzz.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 867
+      },
+      {
+        "name": "🎬极速资源",
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 925
+      },
+      {
+        "name": "🎬魔都资源",
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1277
+      },
+      {
+        "name": "🎬非凡资源",
+        "api": "https://api.ffzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1918
+      },
+      {
+        "name": "🎬暴风资源",
+        "api": "https://bfzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 763
+      },
+      {
+        "name": "🎬最大资源",
+        "api": "https://api.zuidapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 468
+      },
+      {
+        "name": "🎬无尽资源",
+        "api": "https://api.wujinapi.me/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "不匹配",
+        "ms": 196
+      },
+      {
+        "name": "🎬新浪资源",
+        "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 282
+      },
+      {
+        "name": "🎬天涯影视",
+        "api": "https://tyyszyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 217
+      },
+      {
+        "name": "🎬速播资源",
+        "api": "https://subocaiji.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 440
+      },
+      {
+        "name": "🎬金鹰点播",
+        "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 84
+      },
+      {
+        "name": "🎬飘零资源",
+        "api": "https://p2100.net/api.php/provide/vod",
+        "disabled": false,
+        "success": false,
+        "blocked": true,
+        "searchStatus": "🛡",
+        "ms": 87
+      },
+      {
+        "name": "🎬U酷影视",
+        "api": "https://api.ukuapi88.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 111
+      },
+      {
+        "name": "🎬光速资源",
+        "api": "https://api.guangsuapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 118
+      },
+      {
+        "name": "🎬红牛资源",
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 127
+      },
+      {
+        "name": "🎬魔都动漫",
+        "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 564
+      },
+      {
+        "name": "🎬如意资源",
+        "api": "https://cj.rycjapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1324
+      },
+      {
+        "name": "🎬豪华资源",
+        "api": "https://hhzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 486
+      },
+      {
+        "name": "🎬百度云zy",
+        "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+        "disabled": false,
+        "success": false,
+        "blocked": true,
+        "searchStatus": "🛡",
+        "ms": 325
+      },
+      {
+        "name": "🎬艾旦影视",
+        "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+        "disabled": false,
+        "success": false,
+        "blocked": true,
+        "searchStatus": "🛡",
+        "ms": 254
+      },
+      {
+        "name": "🎬量子影视",
+        "api": "https://cj.lziapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1030
+      },
+      {
+        "name": "🎬最大点播",
+        "api": "https://zuidazy.me/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 129
+      },
+      {
+        "name": "🎬无尽影视",
+        "api": "https://api.wujinapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "不匹配",
+        "ms": 590
+      },
+      {
+        "name": "🎬优质资源",
+        "api": "https://api.yzzy-api.com/inc/apijson.php",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 928
+      },
+      {
+        "name": "🎬虎牙资源",
+        "api": "https://www.huyaapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 473
+      },
+      {
+        "name": "🎬鸭鸭资源",
+        "api": "https://cj.yayazy.net/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 556
+      },
+      {
+        "name": "🎬索尼资源",
+        "api": "https://suoniapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 444
+      },
+      {
+        "name": "🎬快车资源",
+        "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 388
+      },
+      {
+        "name": "🎬闪电资源",
+        "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 282
+      },
+      {
+        "name": "🎬樱花资源",
+        "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 413
+      },
+      {
+        "name": "🔞麻豆视频",
+        "api": "https://91md.me/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 112
+      },
+      {
+        "name": "🔞155-资源",
+        "api": "https://155api.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 94
+      },
+      {
+        "name": "🔞玉兔资源",
+        "api": "https://apiyutu.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 156
+      },
+      {
+        "name": "🔞番号资源",
+        "api": "http://fhapi9.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 501
+      },
+      {
+        "name": "🔞-老色逼-",
+        "api": "https://apilsbzy1.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 170
+      },
+      {
+        "name": "🔞小鸡资源",
+        "api": "https://api.xiaojizy.live/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 353
+      },
+      {
+        "name": "🔞黄色仓库",
+        "api": "https://hsckzy.xyz/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 166
+      },
+      {
+        "name": "🔞-大奶子-",
+        "api": "https://apidanaizi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 420
+      },
+      {
+        "name": "🔞jkun资源",
+        "api": "https://jkunzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 133
+      },
+      {
+        "name": "🔞乐播资源",
+        "api": "https://lbapi9.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 319
+      },
+      {
+        "name": "🔞奶香资源",
+        "api": "https://Naixxzy.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 1015
+      },
+      {
+        "name": "🔞森林资源",
+        "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 286
+      },
+      {
+        "name": "🔞辣椒资源",
+        "api": "https://apilj.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 794
+      },
+      {
+        "name": "🔞鲨鱼资源",
+        "api": "https://shayuapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 824
+      },
+      {
+        "name": "🔞豆豆资源",
+        "api": "https://api.douapi.cc/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 256
+      },
+      {
+        "name": "🔞滴滴资源",
+        "api": "https://api.ddapi.cc/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 279
+      },
+      {
+        "name": "🔞黑料资源",
+        "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 683
+      },
+      {
+        "name": "🔞桃花资源",
+        "api": "https://thzy1.me/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 986
+      },
+      {
+        "name": "🔞精品资源",
+        "api": "https://www.jingpinx.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 940
+      },
+      {
+        "name": "🔞 CK-资源",
+        "api": "https://ckzy.me/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 143
+      },
+      {
+        "name": "🔞souavZY",
+        "api": "https://api.souavzyw.net/api.php/provide/vod",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 37
+      },
+      {
+        "name": "🔞-美少女-",
+        "api": "https://www.msnii.com/api/json.php",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 747
+      },
+      {
+        "name": "🔞-黄AVZY",
+        "api": "https://www.pgxdy.com/api/json.php",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 403
+      },
+      {
+        "name": "🔞白嫖资源",
+        "api": "https://www.kxgav.com/api/json.php",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 176
+      },
+      {
+        "name": "🔞杏吧资源",
+        "api": "https://xingba222.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 345
+      },
+      {
+        "name": "🔞大地资源",
+        "api": "https://dadiapi.com/api.php/provide/vod/",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 823
+      },
+      {
+        "name": "🔞色猫资源",
+        "api": "https://api.souavzyw.net/api.php/provide/vod/?ac=list",
+        "disabled": false,
+        "success": false,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 50
+      },
+      {
+        "name": "🔞-奥斯卡-",
+        "api": "https://aosikazy.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "❌",
+        "ms": 1811
+      },
+      {
+        "name": "🔞精品98",
+        "api": "https://jp98.vip/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 666
+      },
+      {
+        "name": "🔞极品资源",
+        "api": "https://jipinvip1.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 396
+      },
+      {
+        "name": "🔞天美资源",
+        "api": "https://tmzyz.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 796
+      },
+      {
+        "name": "🎬巨量资源",
+        "api": "https://api.juliang.live/api/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 1151
+      },
+      {
+        "name": "🎬芒果资源",
+        "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 216
+      },
+      {
+        "name": "🔞星夜资源",
+        "api": "https://xyezy.com/api.php/provide/vod",
+        "disabled": false,
+        "success": true,
+        "blocked": false,
+        "searchStatus": "✅",
+        "ms": 741
       }
     ]
   }
